@@ -1,7 +1,8 @@
-# Zero, NaN and Inf
+## Zero, NaN and Inf
 
-## java.math.BigDecimal
-
-## math/big Float
-
-## decnumber
+| package              | NaN | Infinity | -0 |
+|----------------------|:---:|:--------:|:--:|
+| java.math.BigDecimal | -   | -        | -  |
+| decimal.Decimal      | ?   | ?        | ?  |
+| math/big Float       | -   | +        |    |
+| decnumber            | +   | +        | ?  |
