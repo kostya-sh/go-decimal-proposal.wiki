@@ -4,6 +4,16 @@
 * [math/big Float](http://golang.org/pkg/math/big/#Float)
 * [decimal.Decimal](https://docs.python.org/3/library/decimal.html)
 
+## Useful links from http://speleotrove.com/decimal/
+
+* [General Decimal Arithmetic Testcases](http://speleotrove.com/decimal/dectest.html)
+  * [Operations](http://speleotrove.com/decimal/dtfile.html#ops)
+  * [Conditions](http://speleotrove.com/decimal/dtfile.html#condition)
+* [General Decimal Arithmetic Specification](http://speleotrove.com/decimal/decarith.html)
+  * [Model](http://speleotrove.com/decimal/damodel.html)
+  * [String conversions](http://speleotrove.com/decimal/daconvs.html)
+  * [Arithmetic operations](http://speleotrove.com/decimal/daops.html)
+
 ## Special values
 
 | type                 | NaN | sNaN | qNaN | Infinity | +Infinity | -Infinity | 0 | -0 | +0 |
