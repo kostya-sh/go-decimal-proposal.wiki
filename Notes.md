@@ -1,6 +1,6 @@
 ## Links to other packages
 
-* [java.math.BigDecimal](http://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html)
+* [java.math.BigDecimal](http://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html), [OpenJDK source code](https://github.com/openjdk-mirror/jdk/tree/jdk8u/jdk8u/master/test/java/math/BigDecimal), [OpenJDK tests](https://github.com/openjdk-mirror/jdk/tree/jdk8u/jdk8u/master/test/java/math/BigDecimal)
 * [math/big Float](http://golang.org/pkg/math/big/#Float)
 * [decimal.Decimal](https://docs.python.org/3/library/decimal.html)
 
